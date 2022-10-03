@@ -1,6 +1,8 @@
 # VRCSubs Avatar Toggles
 When using VRCSubs often, you may wish for an easier way to pause the chatbox transcription, or an easier way to toggle translation on an off without going to your desktop and restarting the script. After a recent update, you can now do this via **Avatar Parameters**! If you have a custom avatar, or make avatars for VRCSubs users, you may wish to add toggles.
 
+**This feature is entirely optional! If you don't want to do avatar specific setup, VRCSubs will work without any of this!**
+
 Currently the following toggles are supported:
 * **Pause** (`vrcsub-Pause` AV3 bool param) - When set to True, VRCSubs will pause all transcription
 * **Enable Translation** (`vrcsub-EnableTranslation` AV3 bool param) - When set to True, VRCSubs will translate the chatbox output to the language specified in `Config.yml`
